@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthCentreApp</title>
+    <link rel="shortcut icon" href="assets/images/logo loading screen.png" type="image/x-icon" />
+    <link rel="stylesheet" href="css/swiper.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+    <!-- loading Start -->
+    <div class="loading-screen fixed-top h-100 w-100 ">
+        <div class="container d-flex flex-column gap-5">
+            <div class="text-center">
+                <img src="assets/images/logo loading screen.png" class="img-fluid loading-logo" alt="logo_img" />
+            </div>
+            <div class="d-flex flex-column align-items-center">
+                <button class="btn mouse-btn border-0">
+                    <img src="assets/icons/mouse.svg" alt="mouse_icon" />
+                </button>
+                <span class="text-primary">ENTER</span>
+            </div>
+        </div>
+    </div>
+    <!-- loading End -->
+
+    <!-- Cookies Banner For PC  -->
+    <div class="cookies-banner" id="cookiesBanner">
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-md-8">
+                    <p class="mb-0">By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to
+                        enhance site navigation, analyze
+                        site usage, and assist in our marketing efforts.</p>
+                </div>
+                <div class="col-md-4 d-flex gap-4 justify-content-end align-items-center">
+                    <button onclick="acceptCookies()">Accept</button>
+                    <button onclick="showSettings()">Cookies Settings</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Cookies Popup For Mobile  -->
+    <div class="cookies-overlay" id="cookiesOverlay">
+        <div class="cookies-popup">
+            <p>By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to
+            enhance site navigation, analyze
+            site usage, and assist in our marketing efforts.</p>
+            <button class="allow-btn" onclick="acceptCookies()">Allow</button>
+            <button class="decline-btn" onclick="declineCookies()">Decline</button>
+        </div>
+    </div>
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <div>
+                <a class="navbar-brand" href="/">
+                    <img src="assets/images/logo.png" width="145" class="img-fluid" alt="logo">
+                </a>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul
+                    class="navbar-nav align-items-lg-center justify-content-lg-center flex-lg-grow-1 mb-2 mb-lg-0 mt-lg-0 mt-4">
+                    <li class="nav-item">
+                        <a class="nav-link mx-2 text-primary" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2 text-primary" href="about-us.html">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2 text-primary" href="emergency.html">Emergency</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-2 text-primary" href="contact-us.html">Contact us</a>
+                    </li>
+                </ul>
+                    <a href="login.html">
+                        <button class="btn primary-btn" type="button">
+                            Login
+                        </button>
+                    </a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Hero Start -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row d-flex align-items-center gap-5 gap-lg-0">
+                <div class="col-12 col-lg-6 hero-content">
+                    <h3>
+                        <b>
+                            Monitor Your Health
+                        </b>
+                    </h3>
+                    <h1>Enjoy Your Life</h1>
+                    <p>
+                        Your all-in-one solution for seamless <b>health tracking and management.</b>  Whether you manage it yourself or get our expert
+                        support, stay 
+                        <b>
+                            connected, informed, and empowered
+                        </b>
+                         - anytime, anywhere.
+                         <b>
+                             Available in free and premium editions.
+                         </b>
+                    </p>
+                    <div
+                        class="btn-container d-flex g-3 align-items-center justify-content-center justify-content-lg-start">
+                        <a href="login.html"><button class="btn primary-btn">Get Started Now</button></a>
+                        <button class="btn border-0 demo-btn" id="demo-btn">
+                            <img src="assets/icons/play icon.svg" alt="play icon" />
+                            <span class="mx-2">Request Demo</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 text-lg-start text-center">
+                    <img src="assets/images/hero-Img.svg" class="img-fluid" alt="Hero image" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Hero End -->
+
+    <!-- About Start -->
+    <section class="about-section position-relative">
+        <div class="container">
+            <div class="row row-gap-5">
+                <div class="col-12 col-lg-6">
+                    <div class="about-content">
+                        <h1>Why Choose
+                            HealthCentreApp?</h1>
+                        <p class="about-text">HealthCentreApp provides 
+                            <b>
+                                seamless access
+                            </b>
+                             to personal health records, 
+                             <b>
+                                 instant emergency support
+                             </b>
+                              and
+                              <b>
+                                  AI-powered symptom checking 
+                              </b>
+                       for informed healthcare decisions. Users can 
+                       <b>
+                           monitor health events, 
+                       </b>
+                       set 
+                       <b>
+                           remote care thresholds and alerts,
+                        </b>
+                        and
+                        connect with 
+                        <b>
+                            global consultants
+                        </b>
+                         for expert guidance. Meanwhile, 
+                         <b>
+                             Certified Digital Health Practitioners (CdHPs)
+                         </b>
+                          support
+                        individuals with 
+                        <b>
+                            limited digital access,
+                        </b>
+                         ensuring equitable, 
+                         <b>
+                             inclusive healthcare
+                         </b>
+                          for all citizens.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="row row-gap-3 about-card-container">
+                        <div class="col-12 col-sm-6">
+                            <div class="numbers-card">
+                                <h3 class="text-primary" id="members">5000</h3>
+                                <p>Members</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="numbers-card">
+                                <h3 class="text-primary" id="dha-courses">100+</h3>
+                                <p>Certified Digital Health Practitioners (CdHP)</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="numbers-card">
+                                <h3 class="text-primary" id="hospitals-registered">1000</h3>
+                                <p>Hospitals Registered</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="numbers-card">
+                                <h3 class="text-primary" id="hospitals-registered2">5000</h3>
+                                <p class="text-nowrap">Pharmacies Registered</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- <div class="about-content">
+                        <h1>Access Control Governance</h1>
+                        <p class="about-text">You can authorize your care provider or any medical consultant anywhere in
+                            the world to view your health records and
+                            understand your health journey before prescribing treatment. This access can be granted for
+                            a fixed duration and
+                            extended if required. You have the option to select what information they can see, and you
+                            can revoke access at any
+                            point in time.</p>
+                    </div> -->
+                </div>
+                <!-- <div class="col-12 col-lg-6 about-card-container">
+                    <div class="row row-gap-4">
+                        <div class="col-12 col-sm-6 card-cols">
+                            <div class="about-card">
+                                <div class="about-card-icon">
+                                    <img src="assets/images/emergency icon.svg" alt="icon">
+                                </div>
+                                <div class="about-card-text">
+                                    <h2 class="mt-3">Emergency Location Assistance:</h2>
+                                    <p>Automatically provides details of nearby healthcare providers from any location,
+                                        especially in emergencies when every
+                                        second counts.</p>
+                                </div>
+                            </div>
+                            <div class="about-card mt-4">
+                                <div class="about-card-icon">
+                                    <img src="assets/images/ai icon.svg" alt="icon">
+                                </div>
+                                <div class="about-card-text">
+                                    <h2 class="mt-3">Empowerment Through Advanced AI:</h2>
+                                    <p>Gain all the information you need to manage your health journey with our advanced
+                                        AI features.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 card-cols">
+                            <div class="about-card">
+                                <div class="about-card-icon">
+                                    <img src="assets/images/info icon.svg" alt="icon">
+                                </div>
+                                <div class="about-card-text">
+                                    <h2 class="mt-3">Supporting Citizens with Low Digital Literacy:</h2>
+                                    <p>We provide training for Community Digital Health Assistants to offer services to
+                                        citizens with low digital literacy
+                                        using the Community Edition of our app.</p>
+                                </div>
+                            </div>
+                            <div class="about-card mt-4">
+                                <div class="about-card-icon">
+                                    <img src="assets/images/remote care icon.svg" alt="icon">
+                                </div>
+                                <div class="about-card-text">
+                                    <h2 class="mt-3">Remote Care Monitoring:</h2>
+                                    <p>Enables automatic alerts to carers and relatives on the health of their loved
+                                        ones, with the option to facilitate
+                                        support where applicable.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+            <div class="gradient-img">
+                <img src="assets/images/gradient.svg" alt="IMG">
+            </div>
+        </div>
+    </section>
+    <!-- About End -->
+
+    <!-- Services Start -->
+    <section class="services-container">
+        <div class="container">
+            <!-- <div class="services-text text-center w-50 mx-auto">
+                <h1 class="fw-bold">Different Services We Provide</h1>
+                <p>
+                    Health Monitors bring features which help users keep track
+                    everything related to health. Have a look!
+                </p>
+            </div> -->
+            <div class="row row-gap-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-card p-4 h-100">
+                        <div class="service-img mb-3">
+                            <img src="assets/images/smartphone-call.png" width="30" alt="monitor" />
+                        </div>
+                        <div class="services-content">
+                            <h3>Personal Mobile Health Records</h3>
+                            <p>
+                                Securely capture, store, and access patient data in real-time for informed healthcare decisions at the point of care.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-card p-4 h-100">
+                        <div class="service-img mb-3">
+                            <img src="assets/icons/emergency icon.svg" width="30" alt="monitor" />
+                        </div>
+                        <div class="services-content">
+                            <h3>Accident & Emergency</h3>
+                            <p>
+                                GPS identifies nearby healthcare providers for rapid care
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-card p-4 h-100">
+                        <div class="service-img mb-3">
+                            <img src="assets/icons/ai icon.svg" width="40" alt="monitor" />
+                        </div>
+                        <div class="services-content">
+                            <h3>Symptoms & Triage</h3>
+                            <p>
+                                Create private symptom reports, share with caregivers globally.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-card p-4 h-100">
+                        <div class="service-img mb-3">
+                            <img src="assets/icons/monitor icon.svg" alt="monitor" />
+                        </div>
+                        <div class="services-content">
+                            <h3>Monitor Health</h3>
+                            <p>
+                                Automatically track data and sends alerts for family and caregivers.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-card p-4 h-100">
+                        <div class="service-img mb-3">
+                            <img src="assets/icons/cdha icon.svg" width="45" alt="monitor" />
+                        </div>
+                        <div class="services-content ">
+                            <h3>Trained Certified Digital Health Practitioner (CdHP)</h3>
+                            <p>
+                                Supports citizens with low digital literacy and no smartphones.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-card p-4 h-100">
+                        <div class="service-img mb-3">
+                            <img src="assets/icons/medicine.svg" width="35" alt="monitor" />
+                        </div>
+                        <div class="services-content">
+                            <h3>Medication</h3>
+                            <p>
+                                Manages dosage, reminders, missed doses, and timely alerts.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-card p-4 h-100">
+                        <div class="service-img mb-3">
+                            <img src="assets/icons/remote care icon.svg" width="25" alt="monitor" />
+                        </div>
+                        <div class="services-content">
+                            <h3>Remote Care</h3>
+                            <p>
+                                Sends health alerts to caregivers and family, improving support and peace of mind.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-card p-4 h-100">
+                        <div class="service-img mb-3">
+                            <img src="assets/icons/calendar.svg" width="35" alt="monitor" />
+                        </div>
+                        <div class="services-content">
+                            <h3>Appointments</h3>
+                            <p>
+                                Book, track outcomes, and receive appointment alerts.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-card p-3 h-100">
+                        <div class="service-img mb-4">
+                            <img src="assets/icons/book icon.svg" alt="monitor" />
+                        </div>
+                        <div class="services-content">
+                            <h3>Health Information</h3>
+                            <p>
+                                Trusted AI answers health questions confidently.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="services-card p-3 h-100">
+                        <div class="service-img mb-4">
+                            <img src="assets/icons/octicon_shield-lock-24.svg" alt="monitor" />
+                        </div>
+                        <div class="services-content">
+                            <h3>Data Security</h3>
+                            <p>
+                                Control, manage, and revoke secure access to your health records.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services End -->
+
+    <!-- Review Start -->
+    <section class="review-section">
+        <div class="container">
+            <div class="review-heading text-center">
+                <h1>Our <span>Trustpilot</span> <br class="d-sm-none"> Reviews</h1>
+            </div>
+            <div class="container h-100">
+                <!-- Slider main container -->
+                <div class="swiper h-100">
+                    <!-- Additional required wrapper -->
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="user-review d-flex justify-content-between">
+                                    <div class="review-starts d-flex gap-1">
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                    </div>
+                                    <span class="review-card-time">4 days ago</span>
+                                </div>
+                                <h6 class="review-user-info"><span>by </span>Alishia Fords</h6>
+                                <h3>Great experience!</h3>
+                                <p>Lorem ipsum its simply dummy text of the app so user can see the lorem ipsum. The
+                                    ever industry standard dummy text
+                                    since the 1600’s. Highly recommended!</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="user-review d-flex justify-content-between">
+                                    <div class="review-starts d-flex gap-1">
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                    </div>
+                                    <span class="review-card-time">4 days ago</span>
+                                </div>
+                                <h6 class="review-user-info"><span>by </span>Alishia Fords</h6>
+                                <h3>Great experience!</h3>
+                                <p>Lorem ipsum its simply dummy text of the app so user can see the lorem ipsum. The
+                                    ever industry standard dummy text
+                                    since the 1600’s. Highly recommended!</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="user-review d-flex justify-content-between">
+                                    <div class="review-starts d-flex gap-1">
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                    </div>
+                                    <span class="review-card-time">4 days ago</span>
+                                </div>
+                                <h6 class="review-user-info"><span>by </span>Alishia Fords</h6>
+                                <h3>Great experience!</h3>
+                                <p>Lorem ipsum its simply dummy text of the app so user can see the lorem ipsum. The
+                                    ever industry standard dummy text
+                                    since the 1600’s. Highly recommended!</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="review-card">
+                                <div class="user-review d-flex justify-content-between">
+                                    <div class="review-starts d-flex gap-1">
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                        <div class="star">
+                                            <img src="assets/icons/star.svg" alt="star">
+                                        </div>
+                                    </div>
+                                    <span class="review-card-time">4 days ago</span>
+                                </div>
+                                <h6 class="review-user-info"><span>by </span>Alishia Fords</h6>
+                                <h3>Great experience!</h3>
+                                <p>Lorem ipsum its simply dummy text of the app so user can see the lorem ipsum. The
+                                    ever industry standard dummy text
+                                    since the 1600’s. Highly recommended!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-scrollbar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Review End -->
+
+    <!-- Footer start -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row row-gap-3">
+                <div class="col-lg-5 col-md-6 text-md-start text-center">
+                    <div class="footer-card">
+                        <div class="footer-img">
+                            <a href="">
+                                <img src="assets/images/logo.png" width="170" alt="" class="img-fluid">
+                            </a>
+                        </div>
+                        <div class="footer-content">
+                            <p class="mt-4 mb-3">Join our newsletter for latest updates <br>
+                                and features. You don't want to miss it!</p>
+                            <div class="footer-subscribe position-relative w-100">
+                                <input type="email" class="" placeholder="Enter your email here">
+                                <button type="submit" class="btn">Subscribe</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 text-md-start text-center">
+                    <ul class="navbar-nav">
+                        <h5 class="fw-bold footer-heading text-primary">Home</h5>
+                        <li class="nav-item"><a href="emergency.html" class="nav-link">Emergency</a></li>
+                        <li class="nav-item"><a href="login.html" class="nav-link">Symptoms</a></li>
+                        <li class="nav-item"><a href="login.html" class="nav-link">Remote Care</a></li>
+                        <li class="nav-item"><a href="login.html" class="nav-link">Monitors</a></li>
+                        <li class="nav-item"><a href="login.html" class="nav-link">Health Info</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 text-md-start text-center">
+                    <ul class="navbar-nav">
+                        <h5 class="fw-bold footer-heading text-primary">Communities</h5>
+                        <li class="nav-item"><a href="/" class="nav-link">Hospitals</a>
+                        </li>
+                        <li class="nav-item"><a href="/" class="nav-link">Pharmacies</a></li>
+                        <li class="nav-item"><a href="/" class="nav-link">Certified Digital Health Practitioner</a></li>
+                        <li class="nav-item"><a href="/" class="nav-link">Tech Support</a></li>
+                        <li class="nav-item"><a href="/" class="nav-link">Complaints</a>
+                        </li>
+                        <li class="nav-item"><a href="/" class="nav-link">Reviews</a></li>
+                        <li class="nav-item"><a href="/" class="nav-link">Privacy
+                                Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 text-md-start text-center">
+                    <ul class="navbar-nav">
+                        <h5 class="fw-bold footer-heading text-primary">User Dashboard</h5>
+                        <li class="nav-item"><a href="login.html" class="nav-link">Sponsorship</a></li>
+                        <li class="nav-item"><a href="login.html" class="nav-link">Print</a></li>
+                        <li class="nav-item"><a href="login.html" class="nav-link">Password & 2FA</a></li>
+                        <li class="nav-item"><a href="login.html" class="nav-link">Access Control</a></li>
+                        <li class="nav-item"><a href="login.html" class="nav-link">National Policies</a></li>
+                        <li class="nav-item"><a href="login.html" class="nav-link">Upgrade to Community Edition</a></li>
+                        <li class="nav-item"><a href="login.html" class="nav-link">Delete Account</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr class="mt-5 mb-2">
+        <div class="copyright-section d-flex align-items-center">
+            <p class="font-size">© Copyright 2025 HealthCentreApp. All rights reserved | Developed by
+                                <a href="https://shahbazansari.pro/" target="_blank" class="text-noWrap link-secondary hoverable-link">Shahbaz
+                                    Ansari</a>
+                                    </p>
+            <p class="ms-md-auto me-3 font-size">Share on socials</p>
+            <div class="social-media">
+                <button id="x-share-btn" class="btn p-0 border-0">
+                    <img src="assets/icons/X.svg" alt="img" class="">
+                </button>
+                <button id="fb-share-btn" class="btn p-0 border-0">
+                    <img src="assets/icons/Facebook.svg" alt="img" class="">
+                </button>
+                <a href="https://www.instagram.com/" target="">
+                    <button id="Instagram-share-btn" class="btn p-0 border-0">
+                        <img src="assets/icons/Instagram.svg" alt="img" class="">
+                    </button>
+                </a>
+                <button id="linkedin-share-btn" class="btn p-0 border-0">
+                    <img src="assets/icons/linkedin.svg" alt="img" class="">
+                </button>
+            </div>
+        </div>
+
+    </footer>
+    <!-- Footer end -->
+
+    <!-- Demo Video Start -->
+    <div class="demo-video d-none" id="demo-video">
+        <div class="video-popup">
+            <iframe src="https://www.youtube.com/embed/1WGTftm_IEU?si=LRPCj-aTZp5tMti9"></iframe>
+        </div>
+    </div>
+
+    <script>
+        const cookiesAccepted = localStorage.getItem('cookiesAccepted');
+
+        if (cookiesAccepted === 'true') {
+             document.getElementById('cookiesBanner').classList.add('d-none')
+             document.getElementById('cookiesOverlay').classList.add('d-none')
+            }else{
+                document.getElementById('cookiesBanner').classList.remove('d-none')
+                document.getElementById('cookiesOverlay').classList.remove('d-none')
+        }
+
+        function acceptCookies() {
+            localStorage.setItem('cookiesAccepted' , true)
+            document.getElementById('cookiesBanner').style.display = 'none';
+            document.getElementById('cookiesOverlay').style.display = 'none';
+        }
+        function declineCookies() {
+            document.getElementById('cookiesOverlay').style.display = 'none';
+        }
+        function showSettings() {
+            document.getElementById('cookiesOverlay').style.display = 'flex';
+        }
+        if (window.innerWidth < 768) {
+            document.getElementById('cookiesBanner').style.display = 'none';
+            document.getElementById('cookiesOverlay').style.display = 'flex';
+        }
+
+        document.getElementById('linkedin-share-btn').addEventListener(('click'), () => {
+            const shareUrl = "https://www.linkedin.com/sharing/share-offsite";
+
+            const params = new URLSearchParams({
+                url: "https://health-monitor-sa.vercel.app/",
+                title: "HealthCentreApp",
+                summary: "A smarter way to track and manage your health with our intuitive dashboard. Gain complete control over your well-being, all in one place", // Summary text
+                source: "HealthCentreApp"
+            }).toString();
+
+            window.open(`${shareUrl}?${params}`, "_blank", "width=600,height=400");
+        })
+
+        document.getElementById('x-share-btn').addEventListener(('click'), () => {
+            const tweetText = encodeURIComponent("A smarter way to track and manage your health with our intuitive dashboard. Gain complete control over your well-being, all in one place: https://health-monitor-sa.vercel.app/ #HealthCentreApp");
+            const tweetUrl = `https://twitter.com/intent/tweet?text=${tweetText}`;
+            window.open(tweetUrl, "_blank", "width=600,height=400");
+        })
+
+        document.getElementById('fb-share-btn').addEventListener(('click'), () => {
+            const fbShareUrl = "https://www.facebook.com/sharer/sharer.php";
+            const params = new URLSearchParams({
+                u: "https://health-monitor-sa.vercel.app/", 
+                quote: "A smarter way to track and manage your health with our intuitive dashboard. Gain complete control over your well-being, all in one place", // Text to share
+                hashtag: "#HealthCentreApp",
+            }).toString();
+
+            const shareUrl = `${fbShareUrl}?${params}`;
+            window.open(shareUrl, "_blank", "width=600,height=400");
+        })
+    </script>
+    <!-- Demo Video End -->
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
